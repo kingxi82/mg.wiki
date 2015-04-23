@@ -5,8 +5,9 @@ Welcome to the mg wiki!
 然后是正文，有一个**家畜**，_加些_
 还有一些括号：
 
-`\\code为什么，阔海是做什么耳朵
-if(a==b){print "hello"};`
+`\\code为什么，阔海是做什么耳朵`
+
+`if(a==b){print "hello"};`
 
 来一个超链接[百度](baidu.com)。
 
